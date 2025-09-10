@@ -16,4 +16,6 @@ Ini adalah pertemuan ke-dua pemrograman mobile dan kita memulainya dengan belaja
 1. Registrasi project/direktori/folder dengan git `git init`
 2. Melihat status git `git status`
 3. Tracking perubahan ke git `git add [nama_file]`
-4. Commit perubahan `git commit -m "`
+4. Commit perubahan `git commit -m "pesan commitnya"`
+5. Jika ingin mengembalikan perubahan ke perubahan yang terakhir di commit bisa gunakan perintah `git log`
+7. Jika ingin kembali ke commit tertentu bisa dengan perintah `git reset [kode_commit] --hard`
